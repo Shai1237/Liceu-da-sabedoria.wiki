@@ -1,0 +1,1 @@
+Bem-vindo à wiki do Liceu-da-sabedoria!
